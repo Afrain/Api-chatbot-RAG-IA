@@ -66,8 +66,8 @@ python --version
 Clone o repositório:
 
 ```powershell
-git clone <url-do-repositorio>
-cd chatbot-atendimento-api
+git clone https://github.com/Afrain/Api-chatbot-RAG-IA
+cd Api-chatbot-RAG-IA
 ```
 
 Crie um ambiente virtual:
@@ -142,6 +142,10 @@ http://127.0.0.1:8000/chat
 ```
 
 ## Como Usar a API
+
+### Documentos de Teste
+
+O projeto possui uma pasta chamada `arquivos/` com arquivos que podem ser usados para testar a indexação de documentos e o funcionamento do chatbot. Esses arquivos servem como base para validar o fluxo de upload, processamento, armazenamento vetorial e resposta por RAG.
 
 ### 1. Indexar um Documento PDF
 
